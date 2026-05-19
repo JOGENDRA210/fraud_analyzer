@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local encrypted/runtime state
+fraud_analyzer/data/
+fraud_analyzer/logs/
+fraud_analyzer/outputs/
+fraud_analyzer/config/.env
+fraud_analyzer/config/.env_key
+fraud_analyzer/config/.app_secret
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
